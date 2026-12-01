@@ -15,7 +15,7 @@ export function normalisePhone (phone : string) : string | null  {
     {
         digits = "0" + digits.slice(3);
     }
-    else if (digits.startsWith("92"))
+    else if (digits.startsWith("92")) 
     {
         digits = "0" + digits.slice(2);
     }
