@@ -1,5 +1,3 @@
-
-
 //     var userData ={
 //     name : "Adnan khan",
 //     age : 23,
@@ -32,6 +30,3 @@ import { log } from "node:console";
 //     company: "chairgrowth",
 //     city: undefined
 // }
-
-
-

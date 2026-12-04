@@ -14,9 +14,8 @@ import { log } from "node:console";
 // // console.log(getchai("kashmiri"))
 // // console.log(getchai(2))
 
-
 // // function orderchai (size : "small" | "large" | "medium" | number){
-    
+
 // //     if(size === "small")
 // //     {
 // //         return `small cutting chai`
@@ -35,7 +34,7 @@ import { log } from "node:console";
 //         console.log(`This is the string type of the text ${text}`)
 //     }
 
-//     else if( Array.isArray(text))// this is the best one method because the typeof method have null is also the object  
+//     else if( Array.isArray(text))// this is the best one method because the typeof method have null is also the object
 //     {
 //         for (const s of text)
 //         {
@@ -48,18 +47,11 @@ import { log } from "node:console";
 // object1("adnan ")
 // object1(['a','d','n','a','n'])
 
-
-
-
-
-
-
-// //Utility type in the typescript 
+// //Utility type in the typescript
 // //1. partial: make every property optional. so an object may leave any of them out.
-// //2. required : make every property optional. including the ones makrjed ?. for examples branches 
+// //2. required : make every property optional. including the ones makrjed ?. for examples branches
 // //3. readonly : stop you from changing a property after the object is created.
-// //4. Pick : 'a' | 'b' builds a new type with only the properties you name.  
-
+// //4. Pick : 'a' | 'b' builds a new type with only the properties you name.
 
 // interface collegetype {
 //     name : string,
@@ -77,15 +69,13 @@ import { log } from "node:console";
 // function getcollegedata (data : Partial <collegetype>) {
 
 // }
-// getcollegedata({name: "adnan", location: "peshawar"}) 
-
-
+// getcollegedata({name: "adnan", location: "peshawar"})
 
 // function getcollegedata2 (data: Required<collegetype> ) {
 //     return data ;
 
 // }
-// getcollegedata2({name: "adnan", location: "peshawar", students : 20, branch : 3}) 
+// getcollegedata2({name: "adnan", location: "peshawar", students : 20, branch : 3})
 
 // var getcollegedata3: Readonly<collegetype> ={
 //     name : "adnan",
@@ -93,20 +83,18 @@ import { log } from "node:console";
 //     students : 20
 // }
 
-
 // var getcollegedata4: Pick<collegetype, 'name' | 'location'> ={
 //     name : "adnan",
 //     location : "peshawar",
 // }
 
-
-//  unions and narrowing 
-// 1.   return the id on the basis of the typeof id.. 
+//  unions and narrowing
+// 1.   return the id on the basis of the typeof id..
 //  function describeId (id : string | number) : string  {
 
 //     if (typeof id === "string")
 //     {
-//         return (`Name : ${id}`); 
+//         return (`Name : ${id}`);
 //     }
 //     else
 //         return (`Number : ${id}`)
@@ -115,21 +103,20 @@ import { log } from "node:console";
 // console.log(describeId("adnan"))
 // console.log(describeId(12))
 
-// 2.  return the string in uppercase while also the items in the list 
+// 2.  return the string in uppercase while also the items in the list
 // function shout ( text : string | string[]): string[] {
-    
+
 //     if(Array.isArray(text))
 //     {
 //         return text.map(p => p.toUpperCase())
 //     }
-//     else 
+//     else
 //         return [text.toUpperCase()];
 // }
 // console.log(shout("adnan khan"))
 // console.log(shout(['a','b']))
 
-
-// 3.  return the first items of the list and give the error on the empty list 
+// 3.  return the first items of the list and give the error on the empty list
 // // Empty list: <your decision, in your own words>
 // export function firstOrSelf(x: number | number[]): number {
 //   if (Array.isArray(x)) {
@@ -144,9 +131,7 @@ import { log } from "node:console";
 // console.log(firstOrSelf([1,2,3]))
 // console.log(firstOrSelf([]))
 
-
 //4.   Write type Size = "small" | "medium" | "large" and price(size: Size): number with switch (small 100, medium 150, large 200).
-
 
 // type Size = "small" | "large" | "medium" | "X1";
 
@@ -166,7 +151,6 @@ import { log } from "node:console";
 // console.log(price("medium"));
 // console.log(price("huge"))
 
-
 // 5.  Write type Status = "open" | "closed" and a function that returns true only for "open".
 
 // type Status = "open" | "closed"
@@ -182,30 +166,28 @@ import { log } from "node:console";
 // console.log(openStatus("open"))
 // console.log(openStatus("closed"))
 
-
-// interface and the utility types 
+// interface and the utility types
 
 interface Patient {
-    name : string;
-    phone : string;
-    city: string;
-    note?: string
+  name: string;
+  phone: string;
+  city: string;
+  note?: string;
 }
 
-var object1 : Patient={
-    name : "Adnan khan",
-    phone : "03409374939",
-    city : "Peshawar",
-    note : "This is my intro"
-}
+var object1: Patient = {
+  name: "Adnan khan",
+  phone: "03409374939",
+  city: "Peshawar",
+  note: "This is my intro",
+};
 
 // var object2 : Patient= {
 //     phone : 123456,
 //     city : "Malakand"
 // }
 
-
-function  updatePatient(p : Patient, changes : Partial<Patient>) {
-    p.name = "saqib khan"
-    changes.city ="lower dir";
+function updatePatient(p: Patient, changes: Partial<Patient>) {
+  p.name = "saqib khan";
+  changes.city = "lower dir";
 }
