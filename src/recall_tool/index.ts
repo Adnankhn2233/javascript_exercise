@@ -9,10 +9,10 @@ import {
 
 import { importPatients } from "./patientsCsv.js";
 
-// read the csv file 
+// read the csv file
 const result = await importPatients("patients.csv");
 console.table(result.patients);
-console.table(result.errors)
+console.table(result.errors);
 
 // const patients: Patient[] = [
 //   { name: "azghar", phone: "0312 23 27 123" },
@@ -26,9 +26,6 @@ console.table(result.errors)
 //   { name: "qasir", phone: "  03100323123  " },
 //   { name: "zainab", phone: "+92 345 1234567" },
 // ];
-
-
-
 
 // cleaned normalised
 // const cleaned = patients.map((p) => normalisePhone(p.phone));

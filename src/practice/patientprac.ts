@@ -14,14 +14,14 @@
 // ]
 
 // import { normalisePhone } from "./phone";
-// // filter 
+// // filter
 // function filterByPrefix(patients: Patient[]): Patient[] {
 //   return patients.filter( p => p.phone.startsWith("0312"));
 // }
 
 // // console.log(filterByPrefix(patients))
 
-// // sort 
+// // sort
 // function sortthepatient(patients : Patient[]) : Patient[] {
 //     return [...patients].sort(( x, y ) => x.name.localeCompare( y.name ));
 // }
@@ -29,17 +29,14 @@
 // // console.log((patients));
 // // console.table(patients)
 
-
-// // count 
+// // count
 // function countPatient(p : Patient[]) : number {
 //     return p.filter(p => normalisePhone(p.phone) !==null).length;
 // }
 
 // console.log(countPatient(patients));
 
-
-
-// // 2 sum 
+// // 2 sum
 
 //  function twoSum(nums: number[], target: number) : number[] | null {
 //     let mp = new Map<number,number>();
@@ -58,4 +55,3 @@
 // }
 
 // console.log(twoSum([2,3,4],6))
-

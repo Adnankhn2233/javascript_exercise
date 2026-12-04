@@ -1,4 +1,4 @@
-//            callback   also handle the error  in the createorder 
+//            callback   also handle the error  in the createorder
 
 // function checkInventory (callback: () => void ) {
 //     //callback
@@ -37,11 +37,10 @@
 //     );
 // }
 
-
 // function main ()
 // {
 //     console.log("other process request")
-//     // this is the callback hell which will cost more for the big project and compromised the managing of the project 
+//     // this is the callback hell which will cost more for the big project and compromised the managing of the project
 //     checkInventory(()=> {
 //        createorder((error) => {
 //         if(error)
@@ -73,74 +72,62 @@
 
 // }
 // main()
-// // this will make the callback hell and the solution of this issues is the promises 
+// // this will make the callback hell and the solution of this issues is the promises
 
-
-
-               // Promises 
+// Promises
 function checkInventory(): Promise<void> {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            console.log("check the inventory");
-            resolve();
-            //reject(new Error("failed to check the inventory"));
-        }, 2000
-        );
-    })
-
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      console.log("check the inventory");
+      resolve();
+      //reject(new Error("failed to check the inventory"));
+    }, 2000);
+  });
 }
 
 function createorder(): Promise<void> {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            console.log("Create the order");
-            resolve();
-           // reject(new Error("failed to create the order"));
-        }, 1000
-        );
-    })
-
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      console.log("Create the order");
+      resolve();
+      // reject(new Error("failed to create the order"));
+    }, 1000);
+  });
 }
 
 function chargepayment(): Promise<void> {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            console.log("charge the payment");
-            // resolve();
-            reject(new Error("failed to charge the payment"))
-        }, 2000
-        );
-    })
-
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      console.log("charge the payment");
+      // resolve();
+      reject(new Error("failed to charge the payment"));
+    }, 2000);
+  });
 }
 
 function sendinvoice(): Promise<void> {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            console.log("Sent the invoice");
-            //resolve();
-            reject(new Error("failed to send the invoice to the customer"))
-        }, 1000
-        );
-    })
-
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      console.log("Sent the invoice");
+      //resolve();
+      reject(new Error("failed to send the invoice to the customer"));
+    }, 1000);
+  });
 }
-
 
 function main() {
-    console.log("other process request")
-    checkInventory().
-        then(createorder)
-        .then(chargepayment)
-        .then(sendinvoice)
-        .catch((error) => {
-            console.log((error as Error).message)
-        })
+  console.log("other process request");
+  checkInventory()
+    .then(createorder)
+    .then(chargepayment)
+    .then(sendinvoice)
+    .catch((error) => {
+      console.log((error as Error).message);
+    });
 }
-main()
+main();
 
-
-//  async      await 
+//  async      await
 
 // function checkInventory(): Promise<void> {
 //     return new Promise((resolve, reject) => {
@@ -190,7 +177,6 @@ main()
 
 // }
 
-
 // async function main() {
 //     try{
 //          console.log("other process request")
@@ -208,6 +194,6 @@ main()
 //     catch(error) {
 //         console.log((error as Error).message)
 //     }
-   
+
 // }
 // main()
